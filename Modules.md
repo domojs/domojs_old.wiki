@@ -26,10 +26,10 @@ For now all the existing modules are in the modules folder :
 
 # Builtin modules
 
-* [assets](asset)
-* [core](core)
-* [db](db)
-* [device](device)
-* [explorer](explorer)
-* [notifications](notifications)
-* [settings](settings)
+* [assets](assets_module)
+* [core](core_module)
+* [db](db_module)
+* [device](device_module)
+* [explorer](explorer_module)
+* [notifications](notifications_module)
+* [settings](settings_module)
