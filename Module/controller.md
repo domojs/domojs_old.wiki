@@ -38,14 +38,6 @@ Every controller will exports its available methods to module.exports as an obje
 ## View controller
 
 As mentioned above, the default method on a view controller has to be named index. Here is an example of a view controller displaying its associated view.
-Many view engines are supported :
-
-|view engine| extension |
-|---|---|
-|ejs|.ejs|
-|jade|.jade|
-|jazz|.jazz|
-|bliss|.js.html|
 
 ```js
 module.exports={
@@ -54,3 +46,11 @@ module.exports={
 	},
 }
 ```
+Many view engines are supported :
+
+|view engine| extension |
+|---|---|
+|ejs|.ejs|
+|jade|.jade|
+|jazz|.jazz|
+|bliss|.js.html|
