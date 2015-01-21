@@ -57,3 +57,24 @@ Many view engines are supported :
 |jade|.jade|
 |jazz|.jazz|
 |bliss|.js.html|
+
+## API Controller
+
+As mentioned above, an API controller will be placed by convention in the folder controllers/api. Here is an example of an wake on lan API controller :
+
+```js
+module.exports={
+    get:function(id, callback)
+    {
+        console.log('waking up '+id);
+        require('wake_on_lan').wake(id, function(error){
+            console.log('sent packet');
+            console.log(error);
+            if(error)
+                callback(error);
+            else
+                callback(200);
+        });
+     },
+ }; 
+```
