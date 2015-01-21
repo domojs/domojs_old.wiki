@@ -1,9 +1,9 @@
 # Create your own module
 
 A module can define many features :
-- [controllers](module/controller)
-- [device](module/device)
-- [tile](module/tile)
+- [controllers](controller)
+- [device](device)
+- [tile](tile)
 
 # Existing modules
 
