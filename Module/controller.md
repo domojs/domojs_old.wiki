@@ -47,7 +47,8 @@ module.exports={
 }
 ```
 
-The `this.view()` will look for a view following the pattern : views/*controllerName*/index.*viewEngineExtension*
+The `this.view()` will look for a view following the pattern : views/*controllerName*/index.*viewEngineExtension*.
+
 Many view engines are supported :
 
 |view engine| extension |
