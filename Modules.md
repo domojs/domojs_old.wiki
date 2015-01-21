@@ -24,3 +24,12 @@ For now all the existing modules are in the modules folder :
 * [weather](/npenin/domojs-weather)
 * [wol](/npenin/domojs-wol)
 
+# Builtin modules
+
+* [assets](assets)
+* [core](core)
+* [db](db)
+* [device](device)
+* [explorer](explorer)
+* [notifications](notifications)
+* [settings](settings)
