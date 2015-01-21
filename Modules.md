@@ -5,6 +5,8 @@ A module can define many features :
 - [device](device)
 - [tile](tile)
 - [assets](asset)
+- [routes](route)
+- [initialization](initialization)
 
 # Existing modules
 
