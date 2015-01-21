@@ -4,9 +4,15 @@ Controllers are accessible as soon as they are in the *controllers* folder
 
 # Convention
 
+## Folders
+
+By convention, every controller in the *controllers* folder are considered as view controllers whereas controllers in the *controllers/api* folder are considered as API controllers.
+
+Views have to be placed in the *views folder*.
+
 ## Defaults
 
-The default controller has to be named *home* and its default method has to be either *index* if this is a view controller or *get* if this is an api controller
+The default controller has to be named *home* and its default method has to be either *index* if this is a view controller or *get* if this is an API controller
 
 ## Special Parameters
 
@@ -24,3 +30,27 @@ Any controller having a *routevalues* parameter will get its value set to an obj
 
 ### Other parameters
 Any other parameters will be set matching the parameter name and the name in the query string or in the route if you used a custom route to define your controller
+
+# Making a controller
+
+Every controller will exports its available methods to module.exports as an object.
+
+## View controller
+
+As mentioned above, the default method on a view controller has to be named index. Here is an example of a view controller displaying its associated view.
+Many view engines are supported :
+
+|view engine| extension |
+|---|---|
+|ejs|.ejs|
+|jade|.jade|
+|jazz|.jazz|
+|bliss|.js.html|
+
+```js
+module.exports={
+	index:function(){
+		return this.view();
+	},
+}
+```
