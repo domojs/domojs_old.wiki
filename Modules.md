@@ -26,7 +26,7 @@ For now all the existing modules are in the modules folder :
 
 # Builtin modules
 
-* [assets](assets)
+* [assets](asset)
 * [core](core)
 * [db](db)
 * [device](device)
