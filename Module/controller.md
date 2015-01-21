@@ -23,4 +23,4 @@ Any controller having a *callback* parameter will get a callback to send the app
 Any controller having a *routevalues* parameter will get its value set to an object containing all the keys defined in the route and all the associated values.
 
 ### Other parameters
-Any other parameters will be set using the name in the query string or in the route if you used a custom route to define your controller
+Any other parameters will be set matching the parameter name and the name in the query string or in the route if you used a custom route to define your controller
