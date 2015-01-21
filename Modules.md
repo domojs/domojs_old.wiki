@@ -4,6 +4,7 @@ A module can define many features :
 - [controllers](controller)
 - [device](device)
 - [tile](tile)
+- [assets](asset)
 
 # Existing modules
 
