@@ -1,3 +1,12 @@
+# Create your own module
+
+A module can define many features :
+- [controllers](module/controller)
+- [device](module/device)
+- [tile](module/tile)
+
+# Existing modules
+
 For now all the existing modules are in the modules folder :
 
 * [chat](chat)
@@ -13,3 +22,4 @@ For now all the existing modules are in the modules folder :
 * [users](users)
 * [weather](weather)
 * [wol](wol)
+
